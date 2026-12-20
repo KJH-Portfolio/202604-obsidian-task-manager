@@ -178,7 +178,12 @@ export class ProjectOverviewModal extends Modal {
                 }
 
                 const totalStr = totalDays > 0 ? (isKo ? ` (총 ${totalDays}일간 진행)` : ` (${totalDays} days total)`) : "";
-                ddayBadge.innerHTML = `<span class="myworld-overview-dday-indicator">${statusEmoji} <b>${statusText}</b>${totalStr}</span>`;
+                const indicatorEl = ddayBadge.createSpan({ cls: "myworld-overview-dday-indicator" });
+                indicatorEl.appendText(`${statusEmoji} `);
+                indicatorEl.createEl("b", { text: statusText });
+                if (totalStr) {
+                    indicatorEl.appendText(totalStr);
+                }
             }
         }
 
