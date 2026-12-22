@@ -1,0 +1,165 @@
+{
+  "formatVersion": 1,
+  "description": "Reconstructed JavaScript, assembled in shared-scope dependency order.",
+  "baseline": {
+    "version": "1.2.2",
+    "bytes": 559997,
+    "sha256": "d8ee5485f66ba79091376736ff24af5187f028dbda48bdee0455bc13be048ba6"
+  },
+  "files": [
+    {
+      "path": "src/runtime.js",
+      "original": "esbuild runtime and banner"
+    },
+    {
+      "path": "src/JsonSaveSession.mjs"
+    },
+    {
+      "path": "src/SharedData.js",
+      "original": "shared vault persistence"
+    },
+    {
+      "path": "src/main.imports.js",
+      "original": "src/main.ts"
+    },
+    {
+      "path": "src/ui/CalendarWidget.imports.js",
+      "original": "src/ui/CalendarWidget.ts"
+    },
+    {
+      "path": "src/i18n.js",
+      "original": "src/i18n.ts"
+    },
+    {
+      "path": "src/ui/CalendarWidget.js",
+      "original": "src/ui/CalendarWidget.ts"
+    },
+    {
+      "path": "src/ui/DDayBadgePlugin.js",
+      "original": "src/ui/DDayBadgePlugin.ts"
+    },
+    {
+      "path": "src/ui/CopyToExecutionWidget.js",
+      "original": "src/ui/CopyToExecutionWidget.ts"
+    },
+    {
+      "path": "src/ui/AddExecutionTaskWidget.js",
+      "original": "src/ui/AddExecutionTaskWidget.ts"
+    },
+    {
+      "path": "src/ui/ScheduleHeaderButtonsWidget.js",
+      "original": "src/ui/ScheduleHeaderButtonsWidget.ts"
+    },
+    {
+      "path": "src/settings.imports.js",
+      "original": "src/settings.ts"
+    },
+    {
+      "path": "src/suggest.js",
+      "original": "src/suggest.ts"
+    },
+    {
+      "path": "src/settings.js",
+      "original": "src/settings.ts"
+    },
+    {
+      "path": "src/TaskUtils.imports.js",
+      "original": "src/TaskUtils.ts"
+    },
+    {
+      "path": "src/vendor/CommonMark.js"
+    },
+    {
+      "path": "src/Constants.js",
+      "original": "src/Constants.ts"
+    },
+    {
+      "path": "src/SegmentGoals.js",
+      "original": "Segment goal presentation and movement"
+    },
+    {
+      "path": "src/TaskUtils.js",
+      "original": "src/TaskUtils.ts"
+    },
+    {
+      "path": "src/Synchronizer.js",
+      "original": "src/Synchronizer.ts"
+    },
+    {
+      "path": "src/ResetManager.imports.js",
+      "original": "src/ResetManager.ts"
+    },
+    {
+      "path": "src/RoutineSyncEngine.js",
+      "original": "src/RoutineSyncEngine.ts"
+    },
+    {
+      "path": "src/DailyClosingDate.js",
+      "original": "Selected daily closing date and cross-month checklist context"
+    },
+    {
+      "path": "src/DailyResetRecovery.js",
+      "original": "Daily reset write-ahead recovery"
+    },
+    {
+      "path": "src/ResetManager.js",
+      "original": "src/ResetManager.ts"
+    },
+    {
+      "path": "src/DocumentBackups.js",
+      "original": "Bounded internal document recovery snapshots"
+    },
+    {
+      "path": "src/TemplateHelper.js",
+      "original": "src/TemplateHelper.ts"
+    },
+    {
+      "path": "src/DateManager.js",
+      "original": "src/DateManager.ts"
+    },
+    {
+      "path": "src/FileManager.js",
+      "original": "src/FileManager.ts"
+    },
+    {
+      "path": "src/ui/RoutineManagerModal.js",
+      "original": "src/ui/RoutineManagerModal.ts"
+    },
+    {
+      "path": "src/ui/TodoManagerModal.js",
+      "original": "src/ui/TodoManagerModal.ts"
+    },
+    {
+      "path": "src/DocFormatter.js",
+      "original": "src/DocFormatter.ts"
+    },
+    {
+      "path": "src/ui/ProjectTaskManagerModal.js",
+      "original": "src/ui/ProjectTaskManagerModal.ts"
+    },
+    {
+      "path": "src/ui/ProjectOverviewModal.js",
+      "original": "src/ui/ProjectOverviewModal.ts"
+    },
+    {
+      "path": "src/ui/ProjectPlanModal.js",
+      "original": "src/ui/ProjectPlanModal.ts"
+    },
+    {
+      "path": "src/ui/ProjectHeaderButtonsWidget.js",
+      "original": "src/ui/ProjectHeaderButtonsWidget.ts"
+    },
+    {
+      "path": "src/ui/MonthlyTransitionModal.js",
+      "original": "src/ui/MonthlyTransitionModal.ts"
+    },
+    {
+      "path": "src/SchedulePresentation.js",
+      "original": "schedule presentation"
+    },
+    {
+      "path": "src/main.js",
+      "original": "src/main.ts"
+    }
+  ]
+}
